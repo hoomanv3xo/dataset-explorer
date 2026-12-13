@@ -163,5 +163,4 @@ dataset-explorer/
 - [ ] Docker setup
 
 ## License
-
-MIT. Add a `LICENSE` file before publishing.
+MIT. See [LICENSE](LICENSE).
