@@ -10,11 +10,11 @@ Upload CSV files, explore them, join them with SQL, and train a quick machine le
 
 A full-stack portfolio project: a **Vue 3** frontend (Vite, Composition API) talking to a **Flask + pandas** backend. It started as a way to practice calling APIs from Vue and grew into a small data analysis tool.
 
-<!-- Add screenshots here, for example:
-![Data tab](docs/data.png)
-![Model tab](docs/model.png)
-![SQL query](docs/query.png)
-![SQL join](docs/join.png)
+
+[Data tab](docs/data.png)
+[Model tab](docs/model.png)
+[SQL query](docs/query.png)
+[SQL join](docs/join.png)
 
 -->
 
